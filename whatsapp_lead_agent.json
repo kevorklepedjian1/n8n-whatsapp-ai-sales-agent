@@ -192,7 +192,13 @@
       "position": [
         128,
         240
-      ]
+      ],
+      "credentials": {
+        "firecrawlApi": {
+          "id": "KhMMDeO01rVgJkYs",
+          "name": "Firecrawl account"
+        }
+      }
     },
     {
       "parameters": {
@@ -871,7 +877,13 @@
       "position": [
         2192,
         1040
-      ]
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "M5ZEubNHgVoBqs8s",
+          "name": "OpenAI account"
+        }
+      }
     },
     {
       "parameters": {
@@ -901,7 +913,7 @@
     },
     {
       "parameters": {
-        "chatId": "REPLACE_WITH_TELEGRAM_CHAT_ID",
+        "chatId": "=.env",
         "text": "=🤖 *Lead Qualified via WhatsApp*\n👤 Name: {{$('Airtable — Load Lead Session').first()?.json?.fields?.name}}\n🏢 Company: {{$('Airtable — Load Lead Session').first()?.json?.fields?.company}}\n🎯 Intent: {{$('Parse Qualification Analysis').first().json.intent}}\n💰 Budget signal: {{$('Parse Qualification Analysis').first().json.budget_signal}}\n⏰ Timeline: {{$('Parse Qualification Analysis').first().json.timeline}}\n😊 Sentiment: {{$('Parse Qualification Analysis').first().json.sentiment}}\n📋 Summary: {{$('Parse Qualification Analysis').first().json.summary}}\n✅ Next steps: {{($('Parse Qualification Analysis').first().json.actions||[]).join(', ')}}",
         "additionalFields": {
           "parse_mode": "Markdown"
@@ -915,7 +927,13 @@
         2544,
         1040
       ],
-      "webhookId": "f7de681d-7f3d-46c1-8b6a-78e7e5e7d874"
+      "webhookId": "f7de681d-7f3d-46c1-8b6a-78e7e5e7d874",
+      "credentials": {
+        "telegramApi": {
+          "id": "CoGescu1WMNGet6N",
+          "name": "Telegram account"
+        }
+      }
     },
     {
       "parameters": {
@@ -1339,6 +1357,7 @@
   },
   "pinData": {},
   "meta": {
+    "templateCredsSetupCompleted": true,
     "instanceId": "688054d3e73aed8f528cd46a68c9cd61fe7208c04099904e63796572ffa16833"
   }
 }
